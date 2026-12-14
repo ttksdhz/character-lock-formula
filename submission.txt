@@ -1,0 +1,7 @@
+[CHARACTER] - Name, age, core traits, visual reference URL.
+[IDENTITY ANCHOR] - One-sentence "essence" (e.g., "reluctant hero who hides vulnerability behind sarcasm").
+[SCENE] - Setting, time of day, mood, weather; placeholder: [SCENE-DETAIL].
+[SHOT] - Camera angle, movement, framing, lens (e.g., "35mm close-up, slow dolly in").
+[CONTINUITY] - Keep wardrobe ([OUTFIT]), lighting ([KEY-LIGHT]), and prop placement ([PROP]) constant across cuts.
+[VOICE] - Dialect, cadence, emotional baseline; prompt: "voice-over: [VOICE-STYLE]".
+[POST-PROD TIPS] - Color grade to [LOOK], add subtitles in [FONT], export at 4K 30fps, file naming "[SCENE]_[SHOT]".
